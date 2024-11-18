@@ -112,10 +112,31 @@ Random Forests, on the other hand, are an ensemble method that consists of multi
 
 ![image](https://github.com/user-attachments/assets/2a61b6dd-82e6-4986-8db0-ab5b12e77ff7)
 
+## Neural Networks
+![image](https://github.com/user-attachments/assets/d3a8069f-0fc5-4789-a97d-c0da0664eafd)
 
+### Neural Networks and Layers
+![image](https://github.com/user-attachments/assets/d603cece-604e-44af-80a1-428a297c7129)
 
+## Machine Learning Evaluation
+![image](https://github.com/user-attachments/assets/64a0f8b1-13f5-4be9-a55c-fe7cfefb8cfe)
 
+![image](https://github.com/user-attachments/assets/e980ad18-79a6-44bf-8d30-5a3e2524c0f1)
 
+## Challenges of Mining Big Data
+* **Volume:** Big data involves massive volumes of information that traditional data mining tools and techniques struggle to handle efficiently.
+* **Velocity:** Data streams in at an unprecedented speed, such as social media updates, sensor data, and financial transactions. Realtime or near-real-time processing is essential to extract valuable insights promptly
+* **Veracity:** Big data often contains noisy, incomplete, or inaccurate information. Ensuring data quality and dealing with uncertainties can be a substantial challenge in mining bigdata effectively.
+* **Value:** Identifying valuable insights from big data can be challenging. With vast amounts of data, it's easy to get lost in irrelevant information.
+* **Privacy and Security:** The sheer amount of data increases the risk of privacy breaches and security threats. Safeguarding sensitive information while allowingdatamining is a significant challenge.
+* **Scalability:** Traditional data mining algorithms may not scale efficiently to handle big data. Developing scalable algorithms and distributed computing solutionsis essential.
+* **Interoperability:** Integrating big data tools and platforms into existing IT infrastructures can be complex. Ensuring that new technologies work seamlesslywith legacy systemsis a challenge.
+* **Regulatory Compliance:** Big data mining must adhere to various regulations and legal constraints, such as GDPR in Europe or
+HIPAA in healthcare. Ensuring compliance whilemining data can be challenging.
+* **Resource Constraints:** Processing and storing big data require significant computational and storage resources. Ensuring access to
+these resources can be a challenge, especially for smaller organizations.
+* **Ethical Concerns:** As data mining becomes more pervasive, ethical concerns regarding data privacy, surveillance, and potential biases in algorithms need to be addressed.
+* **Complexity:** Big data projects often involve complex data preparation, feature engineering, and modeling processes. Managing this complexity and ensuring the interpretability of results can be challenging.
 
 
 
