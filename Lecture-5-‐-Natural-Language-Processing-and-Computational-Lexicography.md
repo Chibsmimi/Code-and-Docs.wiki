@@ -195,7 +195,23 @@ These innovations make it possible to develop more expansive and contextually ri
 ![image](https://github.com/user-attachments/assets/e01d49a6-2d83-4506-98ff-720babbb3466)
 
 
+Computational lexicography models are evaluated both
+quantitatively (using statistical metrics) and qualitatively (through human evaluation and usability testing in NLP applications). This combined approach ensures that lexicons are both linguistically sound and practically useful in a wide range of AI-driven language tasks.
 
+## VADER
+![image](https://github.com/user-attachments/assets/904523a0-03b3-4026-9c3a-52f1b550ab58)
+
+## Lexicon
+![image](https://github.com/user-attachments/assets/11e54634-d5c6-4c2d-bbaf-5fa58750626c)
+
+## VADER Lexicon Code with Sentiment Analysis
+![image](https://github.com/user-attachments/assets/5b856351-55ce-484a-b204-b382b625284b)
+
+## Levels of Sentiment Analysis 
+![image](https://github.com/user-attachments/assets/02a50f3a-2b0e-4292-ad2f-9d1bce4f682d)
+
+## Others?
+![image](https://github.com/user-attachments/assets/d420445e-a3b0-48ef-bf1a-7be71e6c2431)
 
 
 
