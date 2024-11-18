@@ -89,21 +89,21 @@ Basic concepts and types of machine learning: supervised, unsupervised, and rein
 ### Model evaluation and validation techniques
 ![image](https://github.com/user-attachments/assets/1738db41-239c-48b7-9ac6-07b3efcadf2c)
 
-## Data Wrangling and Transformation
+## 7.Data Wrangling and Transformation
 Techniques for manipulating and transforming data using libraries such as Pandas.
 ![image](https://github.com/user-attachments/assets/0ea49cc2-4ee4-48d1-b997-e317017c20aa)
 
 ### Feature engineering and selection methods to improve model performance
 ![image](https://github.com/user-attachments/assets/497eb23b-3a80-4b83-89b3-07d3b757a327)
 
-## Big Data Technologies
+## 8.Big Data Technologies
 ![image](https://github.com/user-attachments/assets/68daaf7f-a0d5-4bbb-80fb-4d5d08675fc1)
 ![image](https://github.com/user-attachments/assets/1ac2fafb-5bc5-4eb3-bf83-fe3b146b8a38)
 
 Introduction to Hadoop, Spark, and other big data tools
 ![image](https://github.com/user-attachments/assets/e431a307-1e4c-4dde-9229-6995db6868e4)
 
-## Ethics and Data Privacy
+## 9.Ethics and Data Privacy
 ![image](https://github.com/user-attachments/assets/40b8b7b1-560e-46bd-a3fc-5f6b6de8b8a2)
 ![image](https://github.com/user-attachments/assets/3ed5b154-9435-44a5-aa53-6ba841aebf45)
 
