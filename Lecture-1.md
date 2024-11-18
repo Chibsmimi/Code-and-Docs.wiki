@@ -29,7 +29,7 @@ Data Scientist Skills:
 * Machine learning
 * Deployment of solutions
 
-Tools 
+### Tools 
 * Python, SQL, Hadoop, Java, Hive, Scala, TensorFow, Keras, Apache, Elastic Search and Julia, JS, C, C#, PHP, R
 
 ## 2.Data Collection and Preprocessing
@@ -38,5 +38,24 @@ Methods for collecting data from various sources
 * Collection methods: App Interfaces, Optical char recognition, robotic process automation, Intelli docu processing and web scraping
 * Data repo’s SQL db, data warehouse (mart) and data lake 
 
-[Lecture 1.pdf](https://github.com/user-attachments/files/17800718/Lecture.1.pdf)
+### Data cleaning and preprocessing techniques to handle missing values, outliers, and inconsistencies
+Steps for preprocessing
+1. Data completion
+1. Data noise reduction
+1. Data transformation
+1. Data reduction
+1. Data validation
 
+### Data integration and transformation processes
+* Extraction from data sources 
+* Transform and integrate the data 
+* Load the data into a repo 
+
+## 3.Exploratory Data Analysis (EDA)
+![image](https://github.com/user-attachments/assets/9771905f-d4c7-49af-95d5-4df687cee50b)
+
+## Identifying patterns, trends, and anomalies in datasets
+![image](https://github.com/user-attachments/assets/638a15fa-d833-4929-9d1e-fce361d40713)
+
+## Use of statistical methods to explore and understand data distributions
+![image](https://github.com/user-attachments/assets/ce09d09e-76b0-4841-b046-e3941965a9d5)
