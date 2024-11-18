@@ -107,7 +107,7 @@ Introduction to Hadoop, Spark, and other big data tools
 ![image](https://github.com/user-attachments/assets/40b8b7b1-560e-46bd-a3fc-5f6b6de8b8a2)
 ![image](https://github.com/user-attachments/assets/3ed5b154-9435-44a5-aa53-6ba841aebf45)
 
-DS Concepts
+### 10.DS Concepts
 ![image](https://github.com/user-attachments/assets/1aa8aacf-35e7-4d31-ac80-c71f9f3ae53e)
 
 
