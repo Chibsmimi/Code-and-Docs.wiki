@@ -63,6 +63,93 @@
 ![image](https://github.com/user-attachments/assets/63060efa-078e-4d81-be42-f0cc5235bc1c)
 
 ## Classification and Prediction
+![image](https://github.com/user-attachments/assets/16125ac1-3d8f-454b-bb11-1bad6363eaff)
+
+## Association Rule Mining
+* Association rule mining identifies patterns or relationships between items in a dataset. It's commonly used in market basket analysis to discover which items are frequently purchased together.
+* Example: Supermarkets analyzing customer purchase data to find associations like "Customers who buy bread also tend to buy butter."
+* Anomaly Detection: Anomaly detection identifies data instances that deviate significantly from the norm or exhibit unusual behavior. It's used to find rare events or outliers.
+* Example: Detecting fraudulent credit card transactions by identifying transactions that significantly differ from a user's typical spending behavior.
+
+## Machine Learning
+* Machine learning algorithms are computational techniques that enable computers to learn and make predictions or decisions from data without being explicitly programmed.
+* Example: Using a decision tree algorithm to predict whether a loan applicant is likely to default based on features like credit score, income, and loan amount
+
+### Unsupervised Learning
+* In supervised learning, the algorithm learns from a labeled dataset, where each input data point is associated with a corresponding target or output label.
+* The algorithm's goal is to learn a mapping or relationship between the input data and the output labels. It aims to make predictions or classifications based on new, unseen data.
+* Example: Consider a spam email classifier. You have a dataset of emails, and each email is labeled as either "spam" or "not spam" (ham). The features of these emails, such as the words used and email metadata, serve as input data.
+* In supervised learning, the algorithm learns from this dataset to predict whether incoming emails are spam or not based on their features. It uses the labels (spam or not spam) to train and fine-tune its predictive model.
+
+### Supervised Learning
+* In unsupervised learning, the algorithm works with unlabeled data, meaning it doesn't have access to explicit target labels or categories. Instead, the algorithm tries to discover patterns, structures, or relationships within the data without any prior guidance.
+* Unsupervised learning is often used for tasks like clustering, dimensionality reduction, and anomaly detection.
+* Example: Imagine you have a dataset of customer purchase history, including what items they bought and when. In unsupervised learning, you might use clustering to group similar customers together based on their purchase behavior. The algorithm would identify patterns within the data, such as customers who frequently buy electronics, customers who prefer clothing, etc., without any predefined categories. This can help businesses understand customer segments for targeted marketing
+
+### Summary
+In summary, supervised learning relies on labeled data to make predictions or classifications, while unsupervised learning seeks to discover patterns and structures in unlabeled data. Both approaches have distinct use cases and are essential in various machine learning applications.
+
+## Machine Learning Algorithms
+Decision trees are a supervised learning algorithm used for classification and regression tasks. They partition the input data into subsets based on features and recursively make decisions at each node to arrive at a final prediction.
+
+Random Forests, on the other hand, are an ensemble method that consists of multiple decision trees. They work by aggregating the predictions of multiple decision trees to improve accuracy and reduce overfitting.
+
+![image](https://github.com/user-attachments/assets/f64fd183-7f08-41b0-8c7f-31f8bcbb9211)
+
+### Random Forest
+![image](https://github.com/user-attachments/assets/13a15af9-4b68-48d0-9be2-c0af8fc632ba)
+
+* Decision trees are simple to understand and interpret but can be prone to overfitting when they become too deep.
+* Random Forests, on the other hand, mitigate overfitting by averaging the predictions of many decision trees, making them more robust and accurate. While decision trees can be used for both classification and regression, Random Forests are primarily used for classification tasks.
+* Supervised or Unsupervised: Both Decision Trees and Random Forests are supervised learning algorithms because they require labeled data during training. In the case of classification, they need labeled examples to learn the decision boundaries.
+
+### SVM
+* SVM is a supervised learning algorithm used for classification and regression tasks. It finds a hyperplane or decision boundary that best separates different classes in the input data while maximizing the margin between them.
+* SVM can also handle non-linear classification by using kernel functions.
+* Difference: SVM aims to find the optimal decision boundary that maximizes the margin between data points of different classes. It is effective in high-dimensional spaces and can handle nonlinear data using kernel tricks.
+* SVM tries to find the "best" boundary by maximizing the margin, while other algorithms like decision trees might create simpler boundaries based on recursive splits.
+* Supervised or Unsupervised: SVM is a supervised learning algorithm, as it relies on labeled data during training to learn the decision boundary.
+
+![image](https://github.com/user-attachments/assets/2a61b6dd-82e6-4986-8db0-ab5b12e77ff7)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
