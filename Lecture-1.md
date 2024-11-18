@@ -59,3 +59,66 @@ Steps for preprocessing
 
 ## Use of statistical methods to explore and understand data distributions
 ![image](https://github.com/user-attachments/assets/ce09d09e-76b0-4841-b046-e3941965a9d5)
+
+## 4.Statistical Foundations
+![image](https://github.com/user-attachments/assets/063b2375-fa51-433e-bed4-0fccb863b2cc)
+
+### Probability theory and distributions
+![image](https://github.com/user-attachments/assets/5e5ba674-fb87-4924-9cb1-5840343572da)
+
+## 5.Data Visualization
+Tools and libraries for creating visualisations (e.g., Matplotlib, Seaborn, Tableau)
+### Techniques
+* Scatterplot
+* Histogram
+* Bar plot
+* Time series
+* Box plot
+* Heat map
+* Correlogram
+* Violin plot
+* Raincloud plot
+
+## 6.Introduction to Machine Learning
+Basic concepts and types of machine learning: supervised, unsupervised, and reinforcement learning
+![image](https://github.com/user-attachments/assets/f0dafa99-acc4-4807-a030-510d6f640efb)
+
+### Key algorithms: regression, classification, clustering, and decision trees
+![image](https://github.com/user-attachments/assets/286cb957-7aa6-41b9-855b-415cbb5ddf8c)
+
+### Model evaluation and validation techniques
+![image](https://github.com/user-attachments/assets/1738db41-239c-48b7-9ac6-07b3efcadf2c)
+
+## Data Wrangling and Transformation
+Techniques for manipulating and transforming data using libraries such as Pandas.
+![image](https://github.com/user-attachments/assets/0ea49cc2-4ee4-48d1-b997-e317017c20aa)
+
+### Feature engineering and selection methods to improve model performance
+![image](https://github.com/user-attachments/assets/497eb23b-3a80-4b83-89b3-07d3b757a327)
+
+## Big Data Technologies
+![image](https://github.com/user-attachments/assets/68daaf7f-a0d5-4bbb-80fb-4d5d08675fc1)
+![image](https://github.com/user-attachments/assets/1ac2fafb-5bc5-4eb3-bf83-fe3b146b8a38)
+
+Introduction to Hadoop, Spark, and other big data tools
+![image](https://github.com/user-attachments/assets/e431a307-1e4c-4dde-9229-6995db6868e4)
+
+## Ethics and Data Privacy
+![image](https://github.com/user-attachments/assets/40b8b7b1-560e-46bd-a3fc-5f6b6de8b8a2)
+![image](https://github.com/user-attachments/assets/3ed5b154-9435-44a5-aa53-6ba841aebf45)
+
+DS Concepts
+![image](https://github.com/user-attachments/assets/1aa8aacf-35e7-4d31-ac80-c71f9f3ae53e)
+
+
+
+
+
+
+
+
+
+
+
+
+
